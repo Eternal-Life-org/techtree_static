@@ -1,1 +1,0 @@
-{"id":"30097","name":"一碗碱液Bowl of Lye\r","transitionsToward":[],"transitionsAway":[],"transitionsTimed":[{"targetID":"30097","newTargetID":"2565","decay":"1s"}],"craftable":false,"clothing":"n\r","insulation":0,"minPickupAge":3,"sounds":[287,1255]}

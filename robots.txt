@@ -1,1 +1,1 @@
-Sitemap: http://tech.lhrs.cn/sitemap.xml
+Sitemap: https://tech.lhrs.cn/sitemap.xml

@@ -1,0 +1,1 @@
+{"id":"35949","name":"扫地机器人LH-110 -  手持","transitionsToward":[{"targetID":"35863","newActorID":"35949","hand":true}],"transitionsAway":[{"actorID":"35949","newTargetID":"35863","hand":true}],"transitionsTimed":[],"craftable":false,"minPickupAge":3,"speedMult":0.5,"techTree":[{"id":"35863","nodes":[{"id":"35949","nodes":[{"id":"35863","nodes":[]}]}]}]}

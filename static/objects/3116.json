@@ -1,1 +1,0 @@
-{"id":"3116","name":"（已过时）带拆除通知的物业围栏Property Fence with Removal Notice","transitionsToward":[],"transitionsAway":[{"actorID":"33","targetID":"3116","newActorID":"33","newTargetID":"3093","hand":true,"tool":true}],"transitionsTimed":[{"targetID":"3116","newTargetID":"2992","decay":"10m"}],"craftable":false,"blocksWalking":true}

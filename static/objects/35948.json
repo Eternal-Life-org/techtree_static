@@ -1,0 +1,1 @@
+{"id":"35948","name":"扫地机器人LH-100 -   手持","transitionsToward":[{"targetID":"35859","newActorID":"35948","hand":true}],"transitionsAway":[{"actorID":"35948","newTargetID":"35859","hand":true}],"transitionsTimed":[],"craftable":false,"minPickupAge":3,"speedMult":0.5,"techTree":[{"id":"35859","nodes":[{"id":"35948","nodes":[{"id":"35859","nodes":[]}]}]}]}

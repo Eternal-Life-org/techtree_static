@@ -1,0 +1,1 @@
+{"id":"36233","name":"双人床Double Bed -  1S","transitionsToward":[],"transitionsAway":[{"actorID":"36233","newActorID":"36219","newTargetID":"36232"}],"transitionsTimed":[{"targetID":"36233","newTargetID":"36219","decay":"1s","move":6}],"craftable":false,"blocksWalking":true,"moveType":6,"moveDistance":1}

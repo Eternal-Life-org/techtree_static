@@ -1,0 +1,1 @@
+{"id":"36231","name":"双人床Double Bed -  右侧  范围 7x7","transitionsToward":[{"actorID":"36230","newTargetID":"36231","hand":true}],"transitionsAway":[],"transitionsTimed":[{"targetID":"36231","decay":"1s"}],"craftable":false,"minPickupAge":3,"speedMult":0,"techTree":[{"id":"36230","nodes":null}]}

@@ -1,1 +1,0 @@
-{"id":"4612","name":"（已过时）Mason Jar of Honey - 2(outdated) Mason Jar of Honey - 2","transitionsToward":[],"transitionsAway":[],"transitionsTimed":[{"targetID":"4612","newTargetID":"4611","decay":"1s"}],"foodValue":[7,0],"craftable":false,"size":1,"minPickupAge":3,"sounds":[405,661]}
